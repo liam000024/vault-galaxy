@@ -1,0 +1,10 @@
+# built by source/build.mjs; the downloads are attached to each release instead
+/Vault Galaxy.app/
+/Vault Galaxy.html
+/obsidian-plugin/
+*.zip
+
+# this computer only
+.DS_Store
+.claude/
+.impeccable/
